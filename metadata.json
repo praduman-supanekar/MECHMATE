@@ -1,0 +1,6 @@
+{
+  "name": "MECHMATE",
+  "description": "Your Mechanical Engineering Study Companion for MSBTE Diploma students. Complete notes, formula bank, engineering calculators, MCQ practice, attendance tracker, timetable, viva questions, practicals, project hub, and placement preparation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
